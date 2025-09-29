@@ -1,4 +1,12 @@
-.bugs.css {
+html {
+    background-color: blanchedalmond;
+}
+.index-css {
 list-style-type: none;
+background-color: aquamarine;
+}
 
+.navigation-css {
+list-style-type: none;
+background-color: bisque;
 }
